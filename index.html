@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cozinha Fácil — Receitas passo a passo para quem nunca cozinhou na vida. Simples, visual e sem complicação.">
+    <meta name="author" content="Marcelo Gomes de Lima">
+    <title>Cozinha Fácil — Receitas para Quem Não Sabe Cozinhar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍳</span>
+                Cozinha<span class="logo-accent">Fácil</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#features">Por que aqui?</a></li>
+                    <li><a href="#recipes">Receitas</a></li>
+                    <li><a href="#steps">Como funciona</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="#cta" class="btn btn-primary btn-nav">Quero começar</a>
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="badge">
+                <span class="badge-dot"></span>
+                Feito para iniciantes de verdade
+            </span>
+            <h1 class="hero-title">
+                Receitas simples para quem <span class="gradient-text">nunca cozinhou</span> na vida.
+            </h1>
+            <p class="hero-subtitle">
+                Nada de termos técnicos ou ingredientes impossíveis. Aqui você aprende passo a passo, com fotos em cada etapa e sem pressa. Se você consegue ferver água, consegue cozinhar.
+            </p>
+            <div class="hero-actions">
+                <a href="#recipes" class="btn btn-primary">Ver receitas fáceis</a>
+                <a href="#steps" class="btn btn-ghost">Como funciona →</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong>+300</strong>
+                    <span>receitas simples</span>
+                </div>
+                <div class="stat">
+                    <strong>5 ingredientes</strong>
+                    <span>em média</span>
+                </div>
+                <div class="stat">
+                    <strong>20 min</strong>
+                    <span>preparo médio</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Por que a Cozinha Fácil?</span>
+                <h2>Chega de <span class="gradient-text">receita difícil</span> que ninguém entende</h2>
+                <p class="section-sub">
+                    A gente explica tudo do jeito que sua avó explicaria: sem frescura, com imagem e sem pressupor que você sabe o que é "refogar até dourar".
+                </p>
+            </div>
+
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon">📷</div>
+                    <h3>Foto em cada passo</h3>
+                    <p>Você vê exatamente como o prato deve estar em cada etapa. Sem adivinhação.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🥕</div>
+                    <h3>Poucos ingredientes</h3>
+                    <p>Receitas com no máximo 7 itens, todos encontrados em qualquer mercado.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Rápido e prático</h3>
+                    <p>A maioria dos pratos fica pronta em menos de 30 minutos. Ideal pra dia de semana.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>Linguagem simples</h3>
+                    <p>Nada de "brunoise" ou "chinois". Falamos "picadinho" e "peneira" mesmo.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">💸</div>
+                    <h3>Barato de verdade</h3>
+                    <p>Ingredientes baratos, sem utensílios caros. Uma panela e uma faca resolvem.</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🧑‍🍳</div>
+                    <h3>Sem julgamento</h3>
+                    <p>Queimou o arroz? Passou o ponto? A gente te ajuda a corrigir e seguir em frente.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RECIPES SHOWCASE ===== -->
+    <section id="recipes" class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Receitas em destaque</span>
+                <h2>Comece por essas <span class="gradient-text">3 clássicas</span></h2>
+                <p class="section-sub">Testadas por iniciantes reais. Se eles conseguiram, você também consegue.</p>
+            </div>
+
+            <div class="recipes-grid">
+                <article class="recipe-card">
+                    <div class="recipe-cover cover-1">
+                        <span class="recipe-badge">Fácil</span>
+                    </div>
+                    <div class="recipe-body">
+                        <h3>Macarrão com alho e óleo</h3>
+                        <p>O prato salvador de todo iniciante. Fica pronto enquanto a água ferve.</p>
+                        <div class="recipe-meta">
+                            <span>⏱️ 15 min</span>
+                            <span>🥕 4 ingredientes</span>
+                        </div>
+                        <a href="#" class="recipe-link">Ver receita →</a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <div class="recipe-cover cover-2">
+                        <span class="recipe-badge">Super Fácil</span>
+                    </div>
+                    <div class="recipe-body">
+                        <h3>Omelete perfeito</h3>
+                        <p>3 ingredientes, 5 minutos. Café da manhã, almoço ou janta resolvidos.</p>
+                        <div class="recipe-meta">
+                            <span>⏱️ 5 min</span>
+                            <span>🥕 3 ingredientes</span>
+                        </div>
+                        <a href="#" class="recipe-link">Ver receita →</a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <div class="recipe-cover cover-3">
+                        <span class="recipe-badge">Intermediário</span>
+                    </div>
+                    <div class="recipe-body">
+                        <h3>Arroz soltinho de verdade</h3>
+                        <p>Passo a passo infalível para o arroz nunca mais empapar.</p>
+                        <div class="recipe-meta">
+                            <span>⏱️ 25 min</span>
+                            <span>🥕 5 ingredientes</span>
+                        </div>
+                        <a href="#" class="recipe-link">Ver receita →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS / STEPS ===== -->
+    <section id="steps" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Como funciona</span>
+                <h2>Aprender a cozinhar em <span class="gradient-text">3 passos</span></h2>
+                <p class="section-sub">Um método pensado para quem não sabe nem acender o fogão.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Escolha uma receita</h3>
+                    <p>Filtre por tempo, ingredientes ou nível. Todas começam no absoluto básico.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Siga o passo a passo</h3>
+                    <p>Cada etapa tem foto e descrição curta. Você sabe exatamente o que fazer e como deve ficar.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Coma sua obra-prima</h3>
+                    <p>Marque como concluída, salve nos favoritos e desbloqueie a próxima receita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">Depoimentos</span>
+                <h2>Pessoas reais que <span class="gradient-text">aprenderam a cozinhar</span></h2>
+            </div>
+
+            <div class="testimonials">
+                <article class="testimonial">
+                    <p>"Eu comia miojo todo dia. Hoje faço arroz, frango e até brigadeiro. Valeu demais!"</p>
+                    <footer>
+                        <strong>Ana, 23</strong>
+                        <span>Estudante universitária</span>
+                    </footer>
+                </article>
+
+                <article class="testimonial">
+                    <p>"Achava impossível cozinhar. As fotos em cada passo mudaram tudo pra mim."</p>
+                    <footer>
+                        <strong>Carlos, 31</strong>
+                        <span>Morando sozinho</span>
+                    </footer>
+                </article>
+
+                <article class="testimonial">
+                    <p>"Minha mãe ficou orgulhosa. Em 2 semanas já estava fazendo jantar pros amigos."</p>
+                    <footer>
+                        <strong>Juliana, 19</strong>
+                        <span>Primeira experiência na cozinha</span>
+                    </footer>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section id="cta" class="cta-section">
+        <div class="container cta-content">
+            <h2>Bora aprender a cozinhar <span class="gradient-text">de verdade?</span></h2>
+            <p>Deixe seu e-mail e receba uma receita fácil por semana direto na sua caixa de entrada. É grátis.</p>
+            <form class="cta-form" onsubmit="event.preventDefault(); this.querySelector('input').value=''; alert('Obrigado! Em breve você receberá a primeira receita.');">
+                <input type="email" placeholder="seu@email.com" required>
+                <button type="submit" class="btn btn-primary">Quero receitas grátis</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon">🍳</span>
+                    Cozinha<span class="logo-accent">Fácil</span>
+                </a>
+                <p>Receitas simples, visuais e sem frescura para quem está aprendendo agora.</p>
+            </div>
+            <div>
+                <h4>Navegar</h4>
+                <ul>
+                    <li><a href="#features">Por que aqui?</a></li>
+                    <li><a href="#recipes">Receitas</a></li>
+                    <li><a href="#steps">Como funciona</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Sobre</h4>
+                <ul>
+                    <li><a href="#">Nossa história</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Parcerias</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <ul>
+                    <li><a href="mailto:ola@cozinhafacil.com">ola@cozinhafacil.com</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Cozinha Fácil — Projeto acadêmico desenvolvido por <strong>Marcelo Gomes de Lima</strong> — Universidade Cruzeiro do Sul.</p>
+            <p class="footer-disc">Ciências da Computação · 1º Semestre · Disciplina: Engenharia de Prompt e Aplicações em IA · Prof. Sergio Ricardo Master Penedo</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Smooth close on link click
+        document.querySelectorAll('.nav-links a').forEach(a => {
+            a.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                menuToggle.classList.remove('active');
+            });
+        });
+
+        // Navbar shadow on scroll
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+    </script>
+
+</body>
+</html>
